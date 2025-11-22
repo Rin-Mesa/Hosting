@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="stylesheet" href="style.css" />
+
+    <title>Static Shop</title>
+
+</head>
+
+<body>
+
+    <header>
+        <div style="display:flex;gap:12px;align-items:center">
+            <h1>Static Shop</h1>
+            <div class="muted" style="font-size:13px">— Frontend only</div>
+        </div>
+
+        <div class="controls">
+            <div style="color:#fff;font-weight:600;margin-right:8px" id="cartCount">Cart: 0</div>
+            <button class="btn" id="openCart">🛒 View Cart</button>
+            <button class="btn" id="openAdmin">⚙️ Admin</button>
+        </div>
+    </header>
+
+    <main>
+        <div class="topbar">
+            <div class="search">
+                <input id="q" placeholder="Search products by name..." />
+            </div>
+
+            <div class="filters">
+                <select id="categoryFilter">
+                    <option value="all">All categories</option>
+                </select>
+
+                <div style="display:flex;align-items:center;gap:8px">
+                    <label class="muted">Price ≤ <span id="priceVal">100</span>$</label>
+                    <input type="range" id="priceRange" min="0" max="500" value="100" />
+                </div>
+
+                <button class="btn" id="resetFilters">Reset</button>
+            </div>
+        </div>
+
+        <section class="grid" id="productGrid">
+            <!-- products injected here -->
+        </section>
+    </main>
+
+    <div class="fab" id="fab">＋</div>
+
+    <!-- Overlay / Modal container -->
+    <div class="overlay" id="overlay">
+        <div class="modal" id="modalContent"></div>
+    </div>
+
+    <footer>
+        <div class="muted" style="font-size:13px">Static Shop • Frontend only demo by MESA.RIN</div>
+    </footer>
+    <script defer src="./script.js"></script>
+
+</body>
+
+</html>
